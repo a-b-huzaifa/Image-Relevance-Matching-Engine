@@ -5,6 +5,7 @@ import { fileURLToPath } from 'url';
 import triggerIngestionRouter from './routes/triggerIngestion.js';
 import jobStatusRouter from './routes/jobStatus.js';
 import matchPostRouter from './routes/matchPost.js';
+import reviewSuggestionsRouter from './routes/reviewSuggestions.js';
 import { startWorker, stopWorker } from './jobs/worker.js';
 
 const app = express();
@@ -31,6 +32,7 @@ app.get('/health', (req, res) => {
 app.use('/', triggerIngestionRouter);
 app.use('/', jobStatusRouter);
 app.use('/', matchPostRouter);
+app.use('/', reviewSuggestionsRouter);
 
 // Start server and background worker when run directly
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
