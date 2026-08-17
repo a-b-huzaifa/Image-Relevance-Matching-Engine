@@ -1,0 +1,5 @@
+.env
+node_modules/
+corpus/images/*
+!corpus/images/.gitkeep
+logs/*.jsonl
