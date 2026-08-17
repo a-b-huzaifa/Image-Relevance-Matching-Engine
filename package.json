@@ -4,6 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
     "migrate": "node migrate.js",
     "seed": "node seed.js",
     "classify": "node scripts/classifyPendingImages.js",
