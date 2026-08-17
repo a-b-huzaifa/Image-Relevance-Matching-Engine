@@ -7,7 +7,9 @@
     "migrate": "node migrate.js",
     "seed": "node seed.js",
     "classify": "node scripts/classifyPendingImages.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "embed:images": "node scripts/embedImages.js",
+    "embed:posts": "node scripts/embedPosts.js",
+    "test": "node --test tests/**/*.test.js"
   },
   "keywords": [],
   "author": "",
