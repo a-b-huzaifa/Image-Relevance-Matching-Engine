@@ -1,0 +1,55 @@
+{
+  "benchmark_date": "2026-08-17T20:33:26.855Z",
+  "metrics": {
+    "total_evaluated_queries": 3,
+    "correct_top1_matches": 0,
+    "correctly_refused_count": 0,
+    "incorrectly_refused_count": 3,
+    "false_positive_matches": 0,
+    "top1_accuracy_precision": 0
+  },
+  "detailed_results": [
+    {
+      "post_id": 1,
+      "post_title": "The Behavior and Adaptations of Red Foxes in North America",
+      "expected_image": "fox 1.jpg",
+      "expected_category": "fox",
+      "suggested_image": null,
+      "top_candidate_filename": "bear1.jpg",
+      "top_candidate_category": "bear",
+      "similarity_score": 0.577502,
+      "guard_status": "rejected_by_guard",
+      "guard_reason": "Similarity 0.58 is below required threshold 0.75",
+      "outcome": "INCORRECT_REFUSAL",
+      "is_correct": false
+    },
+    {
+      "post_id": 2,
+      "post_title": "Arctic Wolf Pack Dynamics and Winter Survival Strategies",
+      "expected_image": "wolf1.jpg",
+      "expected_category": "wolf",
+      "suggested_image": null,
+      "top_candidate_filename": "bear4.jpg",
+      "top_candidate_category": "bear",
+      "similarity_score": 0.65002,
+      "guard_status": "rejected_by_guard",
+      "guard_reason": "Similarity 0.65 is below required threshold 0.75",
+      "outcome": "INCORRECT_REFUSAL",
+      "is_correct": false
+    },
+    {
+      "post_id": 3,
+      "post_title": "Foraging Ecology and Hibernation Patterns of North American Brown Bears",
+      "expected_image": "bear7.jpg",
+      "expected_category": "bear",
+      "suggested_image": null,
+      "top_candidate_filename": "bear7.jpg",
+      "top_candidate_category": "bear",
+      "similarity_score": 0.692728,
+      "guard_status": "rejected_by_guard",
+      "guard_reason": "Similarity 0.69 is below required threshold 0.75",
+      "outcome": "INCORRECT_REFUSAL",
+      "is_correct": false
+    }
+  ]
+}

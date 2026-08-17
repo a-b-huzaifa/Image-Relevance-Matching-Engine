@@ -1,0 +1,20 @@
+[
+  {
+    "post_title": "The Behavior and Adaptations of Red Foxes in North America",
+    "expected_category": "fox",
+    "expected_image_filename": "fox 1.jpg",
+    "notes": "Article discussing red fox hunting adaptations and winter behaviors in North America"
+  },
+  {
+    "post_title": "Arctic Wolf Pack Dynamics and Winter Survival Strategies",
+    "expected_category": "wolf",
+    "expected_image_filename": "wolf1.jpg",
+    "notes": "Article covering arctic wolf packs, hunting coordination, and tundra survival"
+  },
+  {
+    "post_title": "Foraging Ecology and Hibernation Patterns of North American Brown Bears",
+    "expected_category": "bear",
+    "expected_image_filename": "bear7.jpg",
+    "notes": "Article regarding brown/grizzly bear hyperphagia, salmon foraging, and mountain denning"
+  }
+]
