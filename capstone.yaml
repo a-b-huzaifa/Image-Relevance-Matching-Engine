@@ -1,0 +1,26 @@
+run: npm start
+seed: npm run seed
+test: npm test
+base_url: http://localhost:3000
+endpoints:
+  - method: POST
+    path: /ingest
+    description: Triggers asynchronous image ingestion job with daily idempotency
+  - method: GET
+    path: /jobs/:id
+    description: Returns status, attempts, and execution result of an ingestion background job
+  - method: GET
+    path: /posts/:id/images
+    description: Ranks candidate images for a post and returns top match evaluated by safety mismatch guard
+  - method: GET
+    path: /suggestions
+    description: Lists all suggestions, optionally filtered by ?reviewed_status=pending|approved|rejected
+  - method: GET
+    path: /suggestions/:id
+    description: Returns full detail for one suggestion with joined post text and vision metadata
+  - method: POST
+    path: /suggestions/:id/approve
+    description: Sets reviewed_status to approved; rejects re-review if already reviewed
+  - method: POST
+    path: /suggestions/:id/reject
+    description: Sets reviewed_status to rejected with optional review note body; rejects re-review
