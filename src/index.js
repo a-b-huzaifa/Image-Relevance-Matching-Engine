@@ -4,6 +4,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import triggerIngestionRouter from './routes/triggerIngestion.js';
 import jobStatusRouter from './routes/jobStatus.js';
+import matchPostRouter from './routes/matchPost.js';
 import { startWorker, stopWorker } from './jobs/worker.js';
 
 const app = express();
@@ -26,9 +27,10 @@ app.get('/health', (req, res) => {
   res.status(200).json({ status: 'ok', timestamp: new Date().toISOString() });
 });
 
-// Register Stage 4 routes
+// Register API routes
 app.use('/', triggerIngestionRouter);
 app.use('/', jobStatusRouter);
+app.use('/', matchPostRouter);
 
 // Start server and background worker when run directly
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

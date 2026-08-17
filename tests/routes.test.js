@@ -62,4 +62,19 @@ describe('HTTP Routes Tests', () => {
     const body = await res.json();
     assert.strictEqual(body.error, 'Job not found');
   });
+
+  it('GET /posts/999999/images should return 404 for non-existent post', async () => {
+    const res = await fetch(`${baseUrl}/posts/999999/images`);
+    assert.strictEqual(res.status, 404);
+    const body = await res.json();
+    assert.match(body.error, /not found/i);
+  });
+
+  it('GET /posts/1/images should return match response for seeded post', async () => {
+    const res = await fetch(`${baseUrl}/posts/1/images`);
+    assert.strictEqual(res.status, 200);
+    const body = await res.json();
+    assert.strictEqual(['approved_by_guard', 'rejected_by_guard'].includes(body.guard_status), true);
+    assert.strictEqual(typeof body.reason, 'string');
+  });
 });
